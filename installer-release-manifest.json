@@ -1,0 +1,117 @@
+{
+  "schema": "luma-windows-installer-release-v1",
+  "release_tag": "v0.1.0-preview.1",
+  "application_version": "0.1.0",
+  "packaging": "self_contained_current_user_installer",
+  "release_url": "https://github.com/jianhui1006/bio-releases/releases/tag/v0.1.0-preview.1",
+  "published_date": "2026-12-05",
+  "source": {
+    "visibility": "private",
+    "installer_commit": "8e2900d72a8eb0334c3edddf0b9de95b031590b9",
+    "application_commit": "c70bc6c1b3db3a79e8d8763b34d42df99dacb608",
+    "scientific_payload_changed": false,
+    "compiled_source_hash_note": "Hashes describe the exact compiled working-file bytes. Native Windows source files use CRLF checkout per .gitattributes; Git stores normalized LF."
+  },
+  "installer": {
+    "filename": "Luma-Setup-0.1.0-preview.1.exe",
+    "bytes": 425498243,
+    "sha256": "0f032b12586f84e4a6b03458de0d7d046dd3fc66ef7aad21190e7db2cbf212d2",
+    "url": "https://github.com/jianhui1006/bio-releases/releases/download/v0.1.0-preview.1/Luma-Setup-0.1.0-preview.1.exe",
+    "code_signed": false
+  },
+  "payload": {
+    "portable_zip": "Luma-Windows-x64-20261205-tested.zip",
+    "zip_bytes": 495979014,
+    "zip_sha256": "f00f6a933ee43d5a2a535157229d46b54083dcd66cafecc0b083d149e5a64318",
+    "package_manifest_sha256": "c38c983bfdfaabf900ca6ff5872e0547792ef791959169cc9bf1666beada3ed5",
+    "original_file_count": 28227,
+    "file_bytes_unchanged": true,
+    "model": "cyto3",
+    "model_sha256": "2dc3087a8abd7da46d1ab0ddd5824639933cc3ff63b382af3fa1939a392db93c"
+  },
+  "build_record": {
+    "schema": "luma-windows-installer-build-v1",
+    "built_at": "2026-12-05T14:49:28.3980588Z",
+    "installer": {
+      "filename": "Luma-Setup-0.1.0-preview.1.exe",
+      "sha256": "0f032b12586f84e4a6b03458de0d7d046dd3fc66ef7aad21190e7db2cbf212d2",
+      "bytes": 425498243,
+      "code_signed": false
+    },
+    "payload_zip_sha256": "f00f6a933ee43d5a2a535157229d46b54083dcd66cafecc0b083d149e5a64318",
+    "package_manifest_sha256": "c38c983bfdfaabf900ca6ff5872e0547792ef791959169cc9bf1666beada3ed5",
+    "payload_file_count": 28227,
+    "payload_manifest_sha256": "3d021ed9e3f69cdfdae3bfb92f5e6d838421a0386e317cae59dbb5ae3f73e919",
+    "installer_source_files": {
+      "Luma.iss": "5b039eebe980ead884d7534b1817dce597a924a06456e37c4776c4350c2fbfd3",
+      "Start-Luma.cmd": "c7e1211266ea5a56f9dfbf53afa16e768de13dadfb9b221927a98c498f71ddd4",
+      "Check-Luma.cmd": "2f097ba8cb13fb9523b1d0316d03cf08ce0705a5c5b480ac00b7ea26cb7a94be",
+      "使用说明.txt": "ef65ba952c57785cbe52d1a207bd98a3aab7bfb34ff83a2d54aa6e698b0f66de",
+      "Inno-Setup-LICENSE.txt": "2e5346868c2a18434489824e11d65c3031620f792fefc415d05f19cd441abf5c",
+      "luma-install-owner.txt": "d6bd53bb9ca8b7f1d8e15a6efd5513b1df1e21b650d239c32d66bf20b45beb56"
+    },
+    "compiler": {
+      "version": "7.1.1",
+      "sha256": "e0f9f1dc32032650c6629f6dee41eb6d20ba140e4e3c07c25d8a24f9ba781644"
+    },
+    "windows_installer_execution_validated": false
+  },
+  "post_build_acceptance": {
+    "status": "passed",
+    "windows_installer_execution_validated": true,
+    "environment": {
+      "os": "Windows Server 2022 Datacenter x64",
+      "cpu_cores": 2,
+      "ram_gib": 4,
+      "network": "online; no program firewall blocking"
+    },
+    "checks_passed": {
+      "installer_lifecycle": 18,
+      "http_czi_three_scenes": 17,
+      "edge_ui_headless": 9,
+      "non_administrator": 13,
+      "windows_launchers": 8,
+      "builder_negative_cases": 7,
+      "local_python_covering_tests": 115
+    },
+    "check_count_note": "Scopes overlap and counts are not additive.",
+    "system_python_commands_on_standard_user_path": [],
+    "data_files_unchanged_after_uninstall": 61,
+    "saved_scene_results_reopened_after_reinstall": 3,
+    "portable_comparison": "All three scenes match the original Windows portable report for native plane summaries, signal statistics/label hashes, and cell proposal statistics/mask hashes.",
+    "temporary_account_task_and_extra_logon_right_cleaned": true,
+    "not_validated": [
+      "Windows 10/11",
+      "ARM64",
+      "disconnected execution",
+      "manual page-by-page installer wizard",
+      "SmartScreen reputation",
+      "future cross-version data migrations",
+      "portable-to-installer data migration",
+      "biological identification accuracy",
+      "new installer memory peak"
+    ],
+    "report_url": "https://github.com/jianhui1006/bio-releases/releases/download/v0.1.0-preview.1/Luma-Windows-Installer-Acceptance-20261205.md",
+    "build_flag_note": "The original build_record retains its build-time false flag. Subsequent executed acceptance is recorded here and in the external report for the exact installer SHA-256."
+  },
+  "assets": [
+    {
+      "filename": "Luma-Setup-0.1.0-preview.1.exe",
+      "bytes": 425498243,
+      "sha256": "0f032b12586f84e4a6b03458de0d7d046dd3fc66ef7aad21190e7db2cbf212d2",
+      "url": "https://github.com/jianhui1006/bio-releases/releases/download/v0.1.0-preview.1/Luma-Setup-0.1.0-preview.1.exe"
+    },
+    {
+      "filename": "Luma-Windows-Installer-Guide.md",
+      "bytes": 4447,
+      "sha256": "610caf73347fedfcd23284a6ba8f4b6e23f7d2190c14bfeb0684bfa0e305440d",
+      "url": "https://github.com/jianhui1006/bio-releases/releases/download/v0.1.0-preview.1/Luma-Windows-Installer-Guide.md"
+    },
+    {
+      "filename": "Luma-Windows-Installer-Acceptance-20261205.md",
+      "bytes": 4730,
+      "sha256": "86c8e7bac588f98c509407a3b2fe7fd71ccc92e2a0bf2a01b33fc12202cd4041",
+      "url": "https://github.com/jianhui1006/bio-releases/releases/download/v0.1.0-preview.1/Luma-Windows-Installer-Acceptance-20261205.md"
+    }
+  ]
+}
