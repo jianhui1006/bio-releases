@@ -1,0 +1,664 @@
+{
+  "schema": "luma-public-release-v1",
+  "tag": "v0.1.0-preview.1",
+  "release_date": "2026-12-05",
+  "application_version": "0.1.0",
+  "source_revision": "c70bc6c1b3db3a79e8d8763b34d42df99dacb608",
+  "source_repository_visibility": "private",
+  "download_repository": "https://github.com/jianhui1006/bio-releases",
+  "target": "windows-x86_64",
+  "assets": [
+    {
+      "name": "Luma-Windows-x64-20261205-tested.zip",
+      "bytes": 495979014,
+      "sha256": "f00f6a933ee43d5a2a535157229d46b54083dcd66cafecc0b083d149e5a64318"
+    },
+    {
+      "name": "Luma-Windows-User-Guide.md",
+      "bytes": 15770,
+      "sha256": "f3d4589e114b3b2a82e09f8e9aa09bd89eeb21aa22c7f6fb971e14c9b1720baa"
+    },
+    {
+      "name": "Luma-Windows-Acceptance-20261205.md",
+      "bytes": 5706,
+      "sha256": "0a0b65bcfe778e0f9fda8e45de14005a0542f863aa7c9410f5db40c11ccc4877"
+    },
+    {
+      "name": "fastremap-1.21.0.tar.gz",
+      "bytes": 54258,
+      "sha256": "69c14cc36ffff240ad1f14dcb031f5419b022512e4c5000b648f325416f92551"
+    },
+    {
+      "name": "fastremap-1.21.0-LICENSE.txt",
+      "bytes": 7652,
+      "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+    },
+    {
+      "name": "fastremap-1.21.0-GPL-3.0.txt",
+      "bytes": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "name": "fastremap-1.21.0-WINPTHREADS-LICENSE.txt",
+      "bytes": 2883,
+      "sha256": "63263614cdd29f2f93cba85e992f041b31f9fc7b4033692f31269489a8a1b177"
+    },
+    {
+      "name": "fastremap-1.21.0-NOTICE.md",
+      "bytes": 4106,
+      "sha256": "a0f304f5268c0e2de0fbc6ec74b8084955f2eb73d29c2047627325b70cf1b197"
+    }
+  ],
+  "package_manifest_sha256": "c38c983bfdfaabf900ca6ff5872e0547792ef791959169cc9bf1666beada3ed5",
+  "model": {
+    "filename": "data/models/cyto3",
+    "sha256": "2dc3087a8abd7da46d1ab0ddd5824639933cc3ff63b382af3fa1939a392db93c",
+    "bytes": 26566255
+  },
+  "runtime": {
+    "python": "3.12.13",
+    "environments": {
+      "app": {
+        "annotated-doc": "0.0.7",
+        "annotated-types": "0.8.0",
+        "anyio": "4.16.0",
+        "click": "8.5.1",
+        "czifile": "2026.11.26",
+        "fastapi": "0.165.0",
+        "h11": "0.16.0",
+        "idna": "3.20",
+        "imagecodecs": "2026.11.11",
+        "imageio": "2.38.2",
+        "lazy-loader": "0.6",
+        "networkx": "3.7",
+        "numpy": "2.5.5",
+        "opentelemetry-api": "1.45.2",
+        "packaging": "26.4",
+        "pillow": "12.3.0",
+        "pydantic": "2.14.4",
+        "pydantic-core": "2.50.5",
+        "python-multipart": "0.0.34",
+        "scikit-image": "0.26.0",
+        "scipy": "1.18.1",
+        "starlette": "1.10.0",
+        "tifffile": "2026.11.26",
+        "typing-extensions": "4.16.0",
+        "typing-inspection": "0.4.5",
+        "uvicorn": "0.55.0"
+      },
+      "cells": {
+        "cellpose": "3.1.1.1",
+        "colorama": "0.4.6",
+        "fastremap": "1.21.0",
+        "filelock": "4.3.2",
+        "fsspec": "2026.9.0",
+        "imagecodecs": "2026.3.6",
+        "jinja2": "3.1.6",
+        "llvmlite": "0.50.0",
+        "markupsafe": "3.0.4",
+        "mpmath": "1.3.0",
+        "natsort": "8.4.0",
+        "networkx": "3.7",
+        "numba": "0.68.1",
+        "numpy": "2.0.2",
+        "opencv-python-headless": "5.1.0.95",
+        "roifile": "2026.2.10",
+        "scipy": "1.18.1",
+        "setuptools": "84.2.1",
+        "sympy": "1.14.0",
+        "tifffile": "2026.4.11",
+        "torch": "2.15.0+cpu",
+        "tqdm": "4.70.1",
+        "typing-extensions": "4.16.0"
+      }
+    }
+  },
+  "source_mapping": [
+    {
+      "package_path": "Check-Luma.cmd",
+      "source_path": "deploy/windows/Check-Luma.cmd",
+      "package_sha256": "07a5d59d7669c10e1785df5765626431f5a7a58354d99077a318a3ecbe2190cb",
+      "committed_source_sha256": "5f26b31bcd9634cd7e0234886c8558de8df5b357fe779d95aea671d6084cd8eb",
+      "relationship": "batch_crlf_normalization"
+    },
+    {
+      "package_path": "Start-Luma.cmd",
+      "source_path": "deploy/windows/Start-Luma.cmd",
+      "package_sha256": "df7591122290f49b4e0b9e696870eefe3d81e537916119315832da4e95b8bc40",
+      "committed_source_sha256": "46ba1b29cfb6ad8076e9f4adb9d5fc75e5e232ae3857cf432e05187fc1776aba",
+      "relationship": "batch_crlf_normalization"
+    },
+    {
+      "package_path": "bioimage/__init__.py",
+      "source_path": "bioimage/__init__.py",
+      "package_sha256": "2e903cef9dced8be5b43f5e7bae260b29a881874de6724c60d3d6ed8c808ac85",
+      "committed_source_sha256": "2e903cef9dced8be5b43f5e7bae260b29a881874de6724c60d3d6ed8c808ac85",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/analysis.py",
+      "source_path": "bioimage/analysis.py",
+      "package_sha256": "1d37fa64fc3939ba86beac611244acf89464ea484aba576a188a607bf7e887e1",
+      "committed_source_sha256": "1d37fa64fc3939ba86beac611244acf89464ea484aba576a188a607bf7e887e1",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/app.py",
+      "source_path": "bioimage/app.py",
+      "package_sha256": "7048d2d74f825f401e7b62661fef6685eec9573e6d7dd8e072d6079839f14bb0",
+      "committed_source_sha256": "7048d2d74f825f401e7b62661fef6685eec9573e6d7dd8e072d6079839f14bb0",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/benchmark_routes.py",
+      "source_path": "bioimage/benchmark_routes.py",
+      "package_sha256": "829a6191593a4c09fe314ed6021d8e2620266991a59352f2abb33c030bd4268e",
+      "committed_source_sha256": "829a6191593a4c09fe314ed6021d8e2620266991a59352f2abb33c030bd4268e",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/benchmark_store.py",
+      "source_path": "bioimage/benchmark_store.py",
+      "package_sha256": "e59b42d132cc6d9565a3049244ea8b09485806f7188c2c408028391604ddd8b2",
+      "committed_source_sha256": "e59b42d132cc6d9565a3049244ea8b09485806f7188c2c408028391604ddd8b2",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/calibrated_analysis.py",
+      "source_path": "bioimage/calibrated_analysis.py",
+      "package_sha256": "90cd86067b61e5bc4b8eea5710516c991d451fefee58a8d2e85aa0e567cd840e",
+      "committed_source_sha256": "90cd86067b61e5bc4b8eea5710516c991d451fefee58a8d2e85aa0e567cd840e",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/calibration.py",
+      "source_path": "bioimage/calibration.py",
+      "package_sha256": "a3d5747232260cbd53d81a741bc03f8c846767125db5b79363084cf78342b103",
+      "committed_source_sha256": "a3d5747232260cbd53d81a741bc03f8c846767125db5b79363084cf78342b103",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/calibration_routes.py",
+      "source_path": "bioimage/calibration_routes.py",
+      "package_sha256": "0f47b52dfb8e63d87b234d7ae14cd927eb158c9fd8f3275a21d729a10618be54",
+      "committed_source_sha256": "0f47b52dfb8e63d87b234d7ae14cd927eb158c9fd8f3275a21d729a10618be54",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/cell_overlaps.py",
+      "source_path": "bioimage/cell_overlaps.py",
+      "package_sha256": "4f53a2b21546200f3f487a526ecefb45598e643de35644a4310515565e87026d",
+      "committed_source_sha256": "4f53a2b21546200f3f487a526ecefb45598e643de35644a4310515565e87026d",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/cell_proposals.py",
+      "source_path": "bioimage/cell_proposals.py",
+      "package_sha256": "0a9eb6aa46996f6978cee868404e6708b27877c3cc78a7cb30cf21d27b391e30",
+      "committed_source_sha256": "0a9eb6aa46996f6978cee868404e6708b27877c3cc78a7cb30cf21d27b391e30",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/cell_routes.py",
+      "source_path": "bioimage/cell_routes.py",
+      "package_sha256": "6abf4ee103d21891ee3407adccdf9283ccc8acde46d58a521b31cea0b5372620",
+      "committed_source_sha256": "6abf4ee103d21891ee3407adccdf9283ccc8acde46d58a521b31cea0b5372620",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/cell_signal_guidance.py",
+      "source_path": "bioimage/cell_signal_guidance.py",
+      "package_sha256": "f51bd19ddb1d90a6a8d14198c7d6b2e2cba97c0b8a9d3ebbab0af3edeae6bf53",
+      "committed_source_sha256": "f51bd19ddb1d90a6a8d14198c7d6b2e2cba97c0b8a9d3ebbab0af3edeae6bf53",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/cell_worker.py",
+      "source_path": "bioimage/cell_worker.py",
+      "package_sha256": "58b5fa78117fc4d6a1511afe821a689f180d7abfd6e40fd0007d7bd9da819ec8",
+      "committed_source_sha256": "58b5fa78117fc4d6a1511afe821a689f180d7abfd6e40fd0007d7bd9da819ec8",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/czi.py",
+      "source_path": "bioimage/czi.py",
+      "package_sha256": "142817d9eb3e740543ad3155b1df7a24710ce89574a3f249ed678895de261369",
+      "committed_source_sha256": "142817d9eb3e740543ad3155b1df7a24710ce89574a3f249ed678895de261369",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/czi_catalog.py",
+      "source_path": "bioimage/czi_catalog.py",
+      "package_sha256": "dd80e37bad120bb7a272a2e7e6dd2110616f69966d99553114ab72fc6d433323",
+      "committed_source_sha256": "dd80e37bad120bb7a272a2e7e6dd2110616f69966d99553114ab72fc6d433323",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/czi_imaging.py",
+      "source_path": "bioimage/czi_imaging.py",
+      "package_sha256": "56dfbf51b23316c3041257a5db594304a4db2cdde8a1acfe4c6c257377efb651",
+      "committed_source_sha256": "56dfbf51b23316c3041257a5db594304a4db2cdde8a1acfe4c6c257377efb651",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/czi_routes.py",
+      "source_path": "bioimage/czi_routes.py",
+      "package_sha256": "3cf028508b909d4fbe8584bc55ccc89c6c73fad6a538169cf27a26c4007c8067",
+      "committed_source_sha256": "3cf028508b909d4fbe8584bc55ccc89c6c73fad6a538169cf27a26c4007c8067",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/desktop.py",
+      "source_path": "bioimage/desktop.py",
+      "package_sha256": "71f2bbc9ef42d8a31c1c2cd416fe59cecaefdce2824b772458c517b5ceac65a4",
+      "committed_source_sha256": "71f2bbc9ef42d8a31c1c2cd416fe59cecaefdce2824b772458c517b5ceac65a4",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/detection.py",
+      "source_path": "bioimage/detection.py",
+      "package_sha256": "a5237e0071ca19a1670a597b5812acc70e2257c8ba31a26fba2b8db19b240fc0",
+      "committed_source_sha256": "a5237e0071ca19a1670a597b5812acc70e2257c8ba31a26fba2b8db19b240fc0",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/detection_cache.py",
+      "source_path": "bioimage/detection_cache.py",
+      "package_sha256": "f26d4548e299bb8185f66f3bb1d8046b2b807aff22c43cccdce4543ea2492528",
+      "committed_source_sha256": "f26d4548e299bb8185f66f3bb1d8046b2b807aff22c43cccdce4543ea2492528",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/file_lock.py",
+      "source_path": "bioimage/file_lock.py",
+      "package_sha256": "10e2efcbc1a7132d54cc28ccb717448a5ac9d8466243bf85fe602a2d13b02a0b",
+      "committed_source_sha256": "10e2efcbc1a7132d54cc28ccb717448a5ac9d8466243bf85fe602a2d13b02a0b",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/imaging.py",
+      "source_path": "bioimage/imaging.py",
+      "package_sha256": "91435994ba24772587d3f73c7d6098f31376bc5989a676dc7549a67346386844",
+      "committed_source_sha256": "91435994ba24772587d3f73c7d6098f31376bc5989a676dc7549a67346386844",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/regions.py",
+      "source_path": "bioimage/regions.py",
+      "package_sha256": "b3c3bf8413a7aa58486c9712bb8bb0973249b30d2f620d2ff32ccf04640c63e7",
+      "committed_source_sha256": "b3c3bf8413a7aa58486c9712bb8bb0973249b30d2f620d2ff32ccf04640c63e7",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/registration.py",
+      "source_path": "bioimage/registration.py",
+      "package_sha256": "5ba2c323808edf6fb15602525d57d05e9b1bf527bd68350e2fad92b3e58280e1",
+      "committed_source_sha256": "5ba2c323808edf6fb15602525d57d05e9b1bf527bd68350e2fad92b3e58280e1",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/runtime_paths.py",
+      "source_path": "bioimage/runtime_paths.py",
+      "package_sha256": "466e148a8c0343e02193697b9d70c6b5d002551b0ce3b05b2eedfdfb699efbf4",
+      "committed_source_sha256": "466e148a8c0343e02193697b9d70c6b5d002551b0ce3b05b2eedfdfb699efbf4",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/server_auth.py",
+      "source_path": "bioimage/server_auth.py",
+      "package_sha256": "ab53fd8e99403f0dd9ca1fcac9943c12c839ad89f27bde6ac75198986e4332bb",
+      "committed_source_sha256": "ab53fd8e99403f0dd9ca1fcac9943c12c839ad89f27bde6ac75198986e4332bb",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/server_limits.py",
+      "source_path": "bioimage/server_limits.py",
+      "package_sha256": "efd20e278ddc3bd00bf74fd51eed96174d5d3b5bab613f352b70cd01aae64861",
+      "committed_source_sha256": "efd20e278ddc3bd00bf74fd51eed96174d5d3b5bab613f352b70cd01aae64861",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/storage.py",
+      "source_path": "bioimage/storage.py",
+      "package_sha256": "4ce5ef7bf6f7b525ec402338f8fa596c67965916198ab926e867529363d0ae01",
+      "committed_source_sha256": "4ce5ef7bf6f7b525ec402338f8fa596c67965916198ab926e867529363d0ae01",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "bioimage/version.py",
+      "source_path": "bioimage/version.py",
+      "package_sha256": "1dc3057ec0a229cea439ccafefd639d6d366220797cec3c4a30c834c355583e9",
+      "committed_source_sha256": "1dc3057ec0a229cea439ccafefd639d6d366220797cec3c4a30c834c355583e9",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "docs/usage/README.md",
+      "source_path": "docs/usage/README.md",
+      "package_sha256": "cb70bdd70e48c58d5257a966f8eb0614a3067ea563acc8f961efee641f5af5a3",
+      "committed_source_sha256": "cb70bdd70e48c58d5257a966f8eb0614a3067ea563acc8f961efee641f5af5a3",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "docs/usage/benchmark.md",
+      "source_path": "docs/usage/benchmark.md",
+      "package_sha256": "bc44f8ed04bf79a9e8048d4df887ba118ca5bb6b05d96ff4a2b555d2690ad7a2",
+      "committed_source_sha256": "bc44f8ed04bf79a9e8048d4df887ba118ca5bb6b05d96ff4a2b555d2690ad7a2",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "docs/usage/exports.md",
+      "source_path": "docs/usage/exports.md",
+      "package_sha256": "37583a66506393bdc33083d2806d73183baabb9d4e0512a0f3ff2cac6f92f74e",
+      "committed_source_sha256": "37583a66506393bdc33083d2806d73183baabb9d4e0512a0f3ff2cac6f92f74e",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "docs/usage/measurements.md",
+      "source_path": "docs/usage/measurements.md",
+      "package_sha256": "48dbe75fd0b4576264b71fa71dc696b1ca1c6566fd0e1eb81ae3407353f903b7",
+      "committed_source_sha256": "48dbe75fd0b4576264b71fa71dc696b1ca1c6566fd0e1eb81ae3407353f903b7",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "docs/usage/windows.md",
+      "source_path": "docs/usage/windows.md",
+      "package_sha256": "45b4216cec9b0084b9de0b4f94e7735611901c3472ad015270fae46865aa0178",
+      "committed_source_sha256": "d1f456916aaf364d503614ae928406db1294f4582dc8c10beadc4b6c4d1a2e24",
+      "relationship": "build_time_documentation_snapshot"
+    },
+    {
+      "package_path": "pyproject.toml",
+      "source_path": "pyproject.toml",
+      "package_sha256": "43a4992f15dcd2ff5959da307d35738d8e684266b01d59a542e49d4e0126f280",
+      "committed_source_sha256": "43a4992f15dcd2ff5959da307d35738d8e684266b01d59a542e49d4e0126f280",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/app.js",
+      "source_path": "static/app.js",
+      "package_sha256": "41b916d005eccdbdc28dc6465fc5ba95ce1f9f97d8b7fe05016f2b149d5a587a",
+      "committed_source_sha256": "41b916d005eccdbdc28dc6465fc5ba95ce1f9f97d8b7fe05016f2b149d5a587a",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/benchmark-layout.js",
+      "source_path": "static/benchmark-layout.js",
+      "package_sha256": "ce15642a6c653c10b987711357e8dfdca851ea736dc8008198dd2c0fcbc4054d",
+      "committed_source_sha256": "ce15642a6c653c10b987711357e8dfdca851ea736dc8008198dd2c0fcbc4054d",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/benchmark-link.js",
+      "source_path": "static/benchmark-link.js",
+      "package_sha256": "0c70eb506cb7223d429174b7c877cd0ddf75a39c5b89b6e9f8b50fc391a78c87",
+      "committed_source_sha256": "0c70eb506cb7223d429174b7c877cd0ddf75a39c5b89b6e9f8b50fc391a78c87",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/benchmark-model.js",
+      "source_path": "static/benchmark-model.js",
+      "package_sha256": "fa915d3cf426afa2fbdf288670b30937381bc61554228a42196249e94ff030b5",
+      "committed_source_sha256": "fa915d3cf426afa2fbdf288670b30937381bc61554228a42196249e94ff030b5",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/benchmark.css",
+      "source_path": "static/benchmark.css",
+      "package_sha256": "4e646c8dc3d9055e888cbf4d78ac74d0e68fd494a42a09617b622fdc9bbf0d53",
+      "committed_source_sha256": "4e646c8dc3d9055e888cbf4d78ac74d0e68fd494a42a09617b622fdc9bbf0d53",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/benchmark.html",
+      "source_path": "static/benchmark.html",
+      "package_sha256": "553260027a39114aecfd9aa978cd4b8cc541debd7ac039a40996b99ae1ebc8a9",
+      "committed_source_sha256": "553260027a39114aecfd9aa978cd4b8cc541debd7ac039a40996b99ae1ebc8a9",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/benchmark.js",
+      "source_path": "static/benchmark.js",
+      "package_sha256": "a52f3a0a17ec08af24f78e14dafa0a7e85b60aa31444ef1d17e286143f038289",
+      "committed_source_sha256": "a52f3a0a17ec08af24f78e14dafa0a7e85b60aa31444ef1d17e286143f038289",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/browse-state.js",
+      "source_path": "static/browse-state.js",
+      "package_sha256": "a0b0e8d9949394f70a1240008f94608e93ead3bace101a50008dc5680190c2c8",
+      "committed_source_sha256": "a0b0e8d9949394f70a1240008f94608e93ead3bace101a50008dc5680190c2c8",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/calibration.js",
+      "source_path": "static/calibration.js",
+      "package_sha256": "83d8a7a39bae8f15c6c720c541ac3a97f3b626be5940dc773c7f0c7cb8e9dae3",
+      "committed_source_sha256": "83d8a7a39bae8f15c6c720c541ac3a97f3b626be5940dc773c7f0c7cb8e9dae3",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/capture.js",
+      "source_path": "static/capture.js",
+      "package_sha256": "7ca40bfdea438e77fa57cc2a338cb611eb24c99a6916c930a866a316435d64bc",
+      "committed_source_sha256": "7ca40bfdea438e77fa57cc2a338cb611eb24c99a6916c930a866a316435d64bc",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/cell-edit.js",
+      "source_path": "static/cell-edit.js",
+      "package_sha256": "930cc828ca5640f18172b43daf1bc4b50ceaa10496a061f27490b0804ebde627",
+      "committed_source_sha256": "930cc828ca5640f18172b43daf1bc4b50ceaa10496a061f27490b0804ebde627",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/cell-overlap.css",
+      "source_path": "static/cell-overlap.css",
+      "package_sha256": "e9685ce3146be73152dbfac0ba9479643f67ba142b2a9d64af48e7f38b58dfef",
+      "committed_source_sha256": "e9685ce3146be73152dbfac0ba9479643f67ba142b2a9d64af48e7f38b58dfef",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/cell-overlap.js",
+      "source_path": "static/cell-overlap.js",
+      "package_sha256": "cdb49af28becda51ed4ad4664fd4a1155b0256a2eed1b82890a9cde1b94fccdd",
+      "committed_source_sha256": "cdb49af28becda51ed4ad4664fd4a1155b0256a2eed1b82890a9cde1b94fccdd",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/cell-proposals.js",
+      "source_path": "static/cell-proposals.js",
+      "package_sha256": "9bf17ec8ba2e64d685470ca5d08afbf7e5a9c0ebd23d7a3eecf7a881d33ec683",
+      "committed_source_sha256": "9bf17ec8ba2e64d685470ca5d08afbf7e5a9c0ebd23d7a3eecf7a881d33ec683",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/czi-sources.css",
+      "source_path": "static/czi-sources.css",
+      "package_sha256": "71a290bc5b10c73719de9c6f744f0ddc24d5fc57967a8ab19236da9bba80ff42",
+      "committed_source_sha256": "71a290bc5b10c73719de9c6f744f0ddc24d5fc57967a8ab19236da9bba80ff42",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/czi-sources.js",
+      "source_path": "static/czi-sources.js",
+      "package_sha256": "c15120c7e27cd5e0262652edbd69e9924ebaa75bf69a7f70779eaa30063a8adc",
+      "committed_source_sha256": "c15120c7e27cd5e0262652edbd69e9924ebaa75bf69a7f70779eaa30063a8adc",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/editor-tools.js",
+      "source_path": "static/editor-tools.js",
+      "package_sha256": "bad3d96e3afe4291d0d976a2596d0bb8671c3dc68c008e03dff3f72a254e8d8d",
+      "committed_source_sha256": "bad3d96e3afe4291d0d976a2596d0bb8671c3dc68c008e03dff3f72a254e8d8d",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/help-entry.css",
+      "source_path": "static/help-entry.css",
+      "package_sha256": "508b45a58ee6fc731f1efc2a2dcb1ffd5f3d8c061f15aba9781a5435579959dc",
+      "committed_source_sha256": "508b45a58ee6fc731f1efc2a2dcb1ffd5f3d8c061f15aba9781a5435579959dc",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/help-fields.js",
+      "source_path": "static/help-fields.js",
+      "package_sha256": "a8b80b40e8aebb3315f1e520d34c2edf7c85534108df512d4b8d860b24910790",
+      "committed_source_sha256": "a8b80b40e8aebb3315f1e520d34c2edf7c85534108df512d4b8d860b24910790",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/help.css",
+      "source_path": "static/help.css",
+      "package_sha256": "e60d599eb7aadc9f5c75999a28f5eea2e7b91cb21f4d8cffa43274c5cf5d75c4",
+      "committed_source_sha256": "e60d599eb7aadc9f5c75999a28f5eea2e7b91cb21f4d8cffa43274c5cf5d75c4",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/help.html",
+      "source_path": "static/help.html",
+      "package_sha256": "5ded66e0eb88b34139249b94f276d0e7b53ce7712fff9205acc23a10588dfd20",
+      "committed_source_sha256": "5ded66e0eb88b34139249b94f276d0e7b53ce7712fff9205acc23a10588dfd20",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/help.js",
+      "source_path": "static/help.js",
+      "package_sha256": "95068921e21a58026a4b6e896c10e0286a82bbc91669c8ce6e9c6e570c994824",
+      "committed_source_sha256": "95068921e21a58026a4b6e896c10e0286a82bbc91669c8ce6e9c6e570c994824",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/index.html",
+      "source_path": "static/index.html",
+      "package_sha256": "e8d10de10be6c05bb528517156dfd1a2d9ae0c517258356f5173529f6feb39bf",
+      "committed_source_sha256": "e8d10de10be6c05bb528517156dfd1a2d9ae0c517258356f5173529f6feb39bf",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/intensity.js",
+      "source_path": "static/intensity.js",
+      "package_sha256": "80edbdda0a0e5ca50fdd8d4ef3d1447e6e31a9be5e48c3a594549c1b0930a122",
+      "committed_source_sha256": "80edbdda0a0e5ca50fdd8d4ef3d1447e6e31a9be5e48c3a594549c1b0930a122",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/parameter-help.css",
+      "source_path": "static/parameter-help.css",
+      "package_sha256": "0f3a2d7cef570976369755ec315f00c0f7433d7b4a788d21d800cbea5b13a9fc",
+      "committed_source_sha256": "0f3a2d7cef570976369755ec315f00c0f7433d7b4a788d21d800cbea5b13a9fc",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/parameter-help.js",
+      "source_path": "static/parameter-help.js",
+      "package_sha256": "609611916675c0eb54ab28b5de05c133935eb962e9d5e56d2e70fca7ecbb4b00",
+      "committed_source_sha256": "609611916675c0eb54ab28b5de05c133935eb962e9d5e56d2e70fca7ecbb4b00",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/region.js",
+      "source_path": "static/region.js",
+      "package_sha256": "ae78e514ddade23c3b036d0bba289aaf42c17beaa33a1b3a49b3c71ec74244c0",
+      "committed_source_sha256": "ae78e514ddade23c3b036d0bba289aaf42c17beaa33a1b3a49b3c71ec74244c0",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/render.js",
+      "source_path": "static/render.js",
+      "package_sha256": "b40f000508e81e6f3dd808425d033b0192bd14e6173c7ba85d9c655356f4f9f5",
+      "committed_source_sha256": "b40f000508e81e6f3dd808425d033b0192bd14e6173c7ba85d9c655356f4f9f5",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/roi.js",
+      "source_path": "static/roi.js",
+      "package_sha256": "48e3490c960c2ffb7a98db3edc02b3ebf9fdaca43da21799f296c2ea3c7ec776",
+      "committed_source_sha256": "48e3490c960c2ffb7a98db3edc02b3ebf9fdaca43da21799f296c2ea3c7ec776",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/selection.js",
+      "source_path": "static/selection.js",
+      "package_sha256": "95bfdba843d3c7bcb718f260adb55586c2f6042e0879a0f886f02526e36c5fbe",
+      "committed_source_sha256": "95bfdba843d3c7bcb718f260adb55586c2f6042e0879a0f886f02526e36c5fbe",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/styles.css",
+      "source_path": "static/styles.css",
+      "package_sha256": "14a70b1c920f84aadfe7293ccab222a96ba9f137a5e7bda9f61a7c5e23c31274",
+      "committed_source_sha256": "14a70b1c920f84aadfe7293ccab222a96ba9f137a5e7bda9f61a7c5e23c31274",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/viewer.js",
+      "source_path": "static/viewer.js",
+      "package_sha256": "f80d941be4df38f7c6c82b68230f1a33ea07a2ee52e6cb0c81268304818994cd",
+      "committed_source_sha256": "f80d941be4df38f7c6c82b68230f1a33ea07a2ee52e6cb0c81268304818994cd",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/workspace.css",
+      "source_path": "static/workspace.css",
+      "package_sha256": "b0bcd2b1ebd7660ac2ad58c9b33aea0a381caefd4ad2f22a2e78e20142199d66",
+      "committed_source_sha256": "b0bcd2b1ebd7660ac2ad58c9b33aea0a381caefd4ad2f22a2e78e20142199d66",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "static/workspace.js",
+      "source_path": "static/workspace.js",
+      "package_sha256": "8b7bc51b6f0bd9431d1422143920b61f77cd3b446455962d0421cd166a08e4d2",
+      "committed_source_sha256": "8b7bc51b6f0bd9431d1422143920b61f77cd3b446455962d0421cd166a08e4d2",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "uv.lock",
+      "source_path": "uv.lock",
+      "package_sha256": "04086c1c5bac4cd3d3354b783e5bf299cd3902d7214307eb2628014053a96e98",
+      "committed_source_sha256": "04086c1c5bac4cd3d3354b783e5bf299cd3902d7214307eb2628014053a96e98",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "workers/cells/pyproject.toml",
+      "source_path": "workers/cells/pyproject.toml",
+      "package_sha256": "fa0c6b3dfbbc9b68783f3119e8cb273c0abbcdbe7ad3d52bbbaa23584afbc88c",
+      "committed_source_sha256": "fa0c6b3dfbbc9b68783f3119e8cb273c0abbcdbe7ad3d52bbbaa23584afbc88c",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "workers/cells/uv.lock",
+      "source_path": "workers/cells/uv.lock",
+      "package_sha256": "d9d81cf71049d7a121cf8907bee98320c0bc2966348adda1f70eed17e26b1b81",
+      "committed_source_sha256": "d9d81cf71049d7a121cf8907bee98320c0bc2966348adda1f70eed17e26b1b81",
+      "relationship": "byte_identical"
+    },
+    {
+      "package_path": "使用说明.txt",
+      "source_path": "deploy/windows/使用说明.txt",
+      "package_sha256": "5a8d13d6b24bf1a687b40a435739812f0cf67ea33cdd64c2337ec33610bc516e",
+      "committed_source_sha256": "5a8d13d6b24bf1a687b40a435739812f0cf67ea33cdd64c2337ec33610bc516e",
+      "relationship": "byte_identical"
+    }
+  ],
+  "provenance_notes": [
+    "Application code, scientific locks, model and dependencies match the exact Windows-tested ZIP. The two batch scripts were normalized to CRLF by the builder.",
+    "The committed Windows usage document has newer acceptance wording than the build-time copy preserved in the ZIP. External guide/report accompany the exact tested artifact.",
+    "The embedded manifest windows_execution_validated=false is a build-time marker; later execution evidence is summarized in the external acceptance report.",
+    "The public repository contains release documentation only; its Git tag is not the private application source history. source_revision identifies the private source snapshot."
+  ],
+  "verification": {
+    "windows_os": "Windows Server 2022 Datacenter x64",
+    "cpu_cores": 2,
+    "memory_gb": 4,
+    "network_mode": "online",
+    "offline_execution_validated": false,
+    "http_checks_passed": 17,
+    "edge_ui_checks_passed": 9,
+    "native_desktop_double_click": "passed",
+    "backend_regression_passed": 738,
+    "frontend_regression_passed": 312,
+    "acceptance_harness_regression_passed": 17,
+    "biological_accuracy_evaluated": false,
+    "windows_10_11_validated": false
+  }
+}

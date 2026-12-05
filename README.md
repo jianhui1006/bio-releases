@@ -16,6 +16,7 @@ Luma 是用于荧光图像信号检测、细胞轮廓复核和定量结果导出
 - [Windows 使用说明](Windows-使用说明.md)：完整操作流程、数据备份恢复、PNG 与表格导出、测量定义。
 - [Windows 验收报告 · 2026-12-05](Windows-验收报告-20261205.md)：测试范围、速度、内存和跨平台差异。
 - [全部版本](https://github.com/jianhui1006/bio-releases/releases)
+- [发行清单](release-manifest.json) · [文件校验值](SHA256SUMS)
 
 上述两份说明也作为版本附件提供，下载文件名分别为 `Luma-Windows-User-Guide.md` 和 `Luma-Windows-Acceptance-20261205.md`，可下载后阅读。
 
